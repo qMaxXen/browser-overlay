@@ -11,7 +11,7 @@ from PySide6.QtGui import QColor
 from core.updater import check_for_update, check_and_update
 
 # Program version
-APP_VERSION = 'v1.0.0'
+APP_VERSION = 'v1.0.1'
 
 config_file = Path.home() / ".config" / "browser-overlay" / "config.toml"
 windows = []
