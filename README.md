@@ -9,17 +9,17 @@ If you only want Twitch chat, you can use [Twitch Chat Overlay](https://github.c
 
 ## Installation
 
-1. Go to the [releases](https://github.com/qMaxXen/browser-overlay/releases/latest) section of this repository and download `browser-overlay-v1.0.0.tar.xz`.
+1. Go to the [releases](https://github.com/qMaxXen/browser-overlay/releases/latest) section of this repository and download `browser-overlay-v1.0.1.tar.xz`.
 
 2. Move the downloaded file to a convenient folder, then extract it using the terminal with the following command:
 
    ```bash
-   tar -xf browser-overlay-v1.0.0.tar.xz
+   tar -xf browser-overlay-v1.0.1.tar.xz
    ```
 3. Install the required Python packages to run the program:
 
    ```bash
-   cd browser-overlay-v1.0.0
+   cd browser-overlay-v1.0.1
    chmod +x install.sh
    ./install.sh
    ```
